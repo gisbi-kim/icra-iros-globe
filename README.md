@@ -1,2 +1,5 @@
 # icra-iros-globe
-location visualization
+- A location visualization
+- https://gisbi-kim.github.io/icra-iros-globe/
+
+
