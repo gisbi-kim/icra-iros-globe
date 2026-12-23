@@ -94,7 +94,7 @@
 <div id="canvas-container"></div>
 <div class="overlay-top">
   <h1>IEEE <span class="icra">ICRA</span> &amp; <span class="iros">IROS</span> Conference Locations</h1>
-  <p>Robotics &amp; Automation / Intelligent Robots &amp; Systems — 1984–2028</p>
+  <p>Robotics &amp; Automation / Intelligent Robots &amp; Systems — 1984–2030</p>
   <div style="display:flex;gap:10px;margin-top:6px;flex-wrap:wrap;">
     <span style="font-size:11px;color:#f5a623;font-family:'JetBrains Mono',monospace;">● Americas</span>
     <span style="font-size:11px;color:#44ddcc;font-family:'JetBrains Mono',monospace;">● Asia</span>
@@ -162,9 +162,9 @@ function loadData(jsonUrl, callback) {
 
     // ── Cumulative line chart by continent ──
     var continentMap = {
-      'Americas': {countries:['USA','Canada','Mexico'], color:'#f5a623'},
-      'Asia': {countries:['Japan','China','South Korea','Taiwan','Singapore'], color:'#44ddcc'},
-      'Europe': {countries:['France','Germany','Belgium','Spain','Italy','Sweden','Switzerland','UK','Austria','Portugal','Czech Republic'], color:'#bb77ee'},
+      'Americas': {countries:['USA','Canada','Mexico','Brazil'], color:'#f5a623'},
+      'Asia': {countries:['Japan','China','South Korea','Taiwan','Singapore','Thailand'], color:'#44ddcc'},
+      'Europe': {countries:['France','Germany','Belgium','Spain','Italy','Sweden','Switzerland','UK','Austria','Portugal','Czech Republic','Netherlands'], color:'#bb77ee'},
       'Middle East': {countries:['UAE'], color:'#e6d44d'},
       'Oceania': {countries:['Australia'], color:'#ff5577'}
     };
@@ -549,10 +549,10 @@ var globalMaxYear = Math.max.apply(null, allYears);
 
 function getContinentColor(country) {
   var c = country || '';
-  if(['USA','Canada','Mexico'].indexOf(c) >= 0) return '#f5a623';
-  if(['Japan','China','South Korea','Taiwan','Singapore'].indexOf(c) >= 0) return '#44ddcc';
+  if(['USA','Canada','Mexico','Brazil'].indexOf(c) >= 0) return '#f5a623';
+  if(['Japan','China','South Korea','Taiwan','Singapore','Thailand'].indexOf(c) >= 0) return '#44ddcc';
   if(['UAE'].indexOf(c) >= 0) return '#e6d44d';
-  if(['France','Germany','Belgium','Spain','Italy','Sweden','Switzerland','UK','Austria','Portugal','Czech Republic'].indexOf(c) >= 0) return '#bb77ee';
+  if(['France','Germany','Belgium','Spain','Italy','Sweden','Switzerland','UK','Austria','Portugal','Czech Republic','Netherlands'].indexOf(c) >= 0) return '#bb77ee';
   if(['Australia'].indexOf(c) >= 0) return '#ff5577';
   return '#6a6a80';
 }

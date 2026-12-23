@@ -1,6 +1,6 @@
 {
   "title": "IEEE ICRA & IROS Conference Locations",
-  "subtitle": "Robotics & Automation / Intelligent Robots & Systems — 1984–2028",
+  "subtitle": "Robotics & Automation / Intelligent Robots & Systems — 1984–2030",
   "conferences": {
     "ICRA": {
       "full_name": "IEEE International Conference on Robotics and Automation",
@@ -50,7 +50,9 @@
         { "year": 2025, "city": "Atlanta, GA", "country": "USA", "lat": 33.749, "lon": -84.388 },
         { "year": 2026, "city": "Vienna", "country": "Austria", "lat": 48.208, "lon": 16.374 },
         { "year": 2027, "city": "Seoul", "country": "South Korea", "lat": 37.567, "lon": 126.978 },
-        { "year": 2028, "city": "Guadalajara", "country": "Mexico", "lat": 20.677, "lon": -103.347 }
+        { "year": 2028, "city": "Rio de Janeiro", "country": "Brazil", "lat": -22.907, "lon": -43.173 },
+        { "year": 2029, "city": "Milan", "country": "Italy", "lat": 45.464, "lon": 9.190 },
+        { "year": 2030, "city": "Bangkok", "country": "Thailand", "lat": 13.756, "lon": 100.502 }
       ]
     },
     "IROS": {
@@ -97,7 +99,9 @@
         { "year": 2025, "city": "Hangzhou", "country": "China", "lat": 30.274, "lon": 120.155 },
         { "year": 2026, "city": "Pittsburgh, PA", "country": "USA", "lat": 40.441, "lon": -79.990 },
         { "year": 2027, "city": "Florence", "country": "Italy", "lat": 43.770, "lon": 11.249 },
-        { "year": 2028, "city": "Sydney", "country": "Australia", "lat": -33.869, "lon": 151.209 }
+        { "year": 2028, "city": "Sydney", "country": "Australia", "lat": -33.869, "lon": 151.209 },
+        { "year": 2029, "city": "Anaheim, CA", "country": "USA", "lat": 33.836, "lon": -117.914 },
+        { "year": 2030, "city": "Utrecht", "country": "Netherlands", "lat": 52.091, "lon": 5.121 }
       ]
     }
   }
